@@ -1,10 +1,10 @@
 # IraqOS
 
-IraqOS is an experimental ARM64 operating-system project. Its current bootable build runs on QEMU's virt machine and draws a small, Windows 7-inspired desktop directly into a VirtIO GPU framebuffer. This remains an early prototype: several desktop items are visual demos, and Turtle Terminal supports a small set of in-guest commands rather than Linux applications.
+IraqOS is an experimental ARM64 operating-system project. Its current bootable build runs on QEMU's virt machine and draws a small, inspired desktop directly into a VirtIO GPU framebuffer. This remains an early prototype: several desktop items are visual demos, and Turtle Terminal supports a small set of in-guest commands rather than Linux applications.
 
 ## Build and launch in Termux
 
-Open Termux and start Termux:X11 first. IraqOS uses X11 display `:2` by default; set `DISPLAY` explicitly to use another display. Then run:
+Open Termux and start Termux:X11 or virtual box first. IraqOS uses X11 display `:2` by default; set `DISPLAY` explicitly to use another display. Then run:
 
     cd ~/IraqOS
     ./build.sh
