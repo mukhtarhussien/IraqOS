@@ -18,7 +18,7 @@ The runner uses X11 display `:2` by default (override with `DISPLAY`), keeps the
 
 ## Desktop
 
-After sign-in, IraqOS shows a Windows 7-inspired blue glass desktop with a Start menu, pinned Turtle Terminal, desktop icons, display settings, and small Computer and About prototype windows. The Start menu and right-click menu open desktop actions; the terminal title bar can be dragged, minimized, maximized, restored, and closed. The login panel displays the preset username and a masked decorative password row, and accepts Enter or its arrow button; these are not editable credentials and no authentication check runs. Enter commands through the Termux serial terminal:
+After sign-in, IraqOS shows blue glass desktop with a Start menu, pinned Turtule (typo) Terminal, desktop icons, display settings, and small Computer and About prototype windows. The Start menu and right-click menu open desktop actions; the terminal title bar can be dragged, minimized, maximized, restored, and closed. The login panel displays the preset username and a masked decorative password row, and accepts Enter or its arrow button; these are not editable credentials and no authentication check runs. Enter commands through the Termux serial terminal:
 
 - `START` opens the Start menu
 - `COMPUTER` and `ABOUT` open prototype windows
